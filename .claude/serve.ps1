@@ -11,6 +11,7 @@ $mime = @{
 }
 while ($listener.IsListening) {
   $ctx = $listener.GetContext()
+  $ctx.Response.KeepAlive = $false
   $path = [System.Uri]::UnescapeDataString($ctx.Request.Url.AbsolutePath)
   if ($path -eq '/') { $path = '/index.html' }
   $file = Join-Path $Root ($path.TrimStart('/').Replace('/','\'))

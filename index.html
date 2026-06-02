@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Praha Major 2026 — CS2</title>
+  <meta name="description" content="Oficiální fanouškovský web CS2 Major v Praze 2026 — týmy, rozpis zápasů, pavouk a tabulka." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="brand">
+        <span class="brand__mark">⛌</span>
+        <span class="brand__txt">PRAHA<strong>MAJOR</strong></span>
+        <span class="brand__year">2026</span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#about">O turnaji</a>
+        <a href="#teams">Týmy</a>
+        <a href="#schedule">Rozpis</a>
+        <a href="#bracket">Pavouk</a>
+        <a href="#standings">Tabulka</a>
+      </nav>
+      <button class="nav__burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__grid"></div>
+    <div class="container hero__inner">
+      <p class="hero__kicker">Counter-Strike 2 · Valve Champions Tournament</p>
+      <h1 class="hero__title">PRAHA<br><span>MAJOR</span> 2026</h1>
+      <p class="hero__sub">24 nejlepších týmů světa. Prizepool <strong>$1 250 000</strong>. Jeden šampion. To vše v O2 areně v Praze.</p>
+      <div class="hero__cta">
+        <a href="#schedule" class="btn btn--primary">Rozpis zápasů</a>
+        <a href="#teams" class="btn btn--ghost">Účastníci</a>
+      </div>
+      <div class="hero__meta">
+        <div class="hero__metaItem"><span>📍 Místo</span><strong>O2 Arena, Praha</strong></div>
+        <div class="hero__metaItem"><span>🗓 Termín</span><strong>12. – 26. červen 2026</strong></div>
+        <div class="hero__metaItem"><span>💰 Prizepool</span><strong>$1 250 000</strong></div>
+      </div>
+    </div>
+    <!-- COUNTDOWN -->
+    <div class="container">
+      <div class="countdown" id="countdown" aria-label="Odpočet do startu">
+        <div class="cd__box"><span id="cd-d">00</span><label>dní</label></div>
+        <div class="cd__box"><span id="cd-h">00</span><label>hodin</label></div>
+        <div class="cd__box"><span id="cd-m">00</span><label>minut</label></div>
+        <div class="cd__box"><span id="cd-s">00</span><label>sekund</label></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / STATS -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__tag">01 — O turnaji</span>
+        <h2>Největší CS2 svátek roku</h2>
+      </div>
+      <div class="about">
+        <p class="about__lead">
+          Praha Major 2026 je vyvrcholením celé sezóny Counter-Strike 2. Tři týdny napěťové akce,
+          tři fáze turnaje a 24 týmů, které se probojovaly z regionálních kvalifikací po celém světě.
+        </p>
+        <div class="stats">
+          <div class="stat"><strong>24</strong><span>týmů</span></div>
+          <div class="stat"><strong>3</strong><span>fáze turnaje</span></div>
+          <div class="stat"><strong>18 000</strong><span>diváků v aréně</span></div>
+          <div class="stat"><strong>$1.25M</strong><span>prizepool</span></div>
+        </div>
+        <div class="phases">
+          <div class="phase">
+            <span class="phase__num">Fáze 1</span>
+            <h3>Opening Stage</h3>
+            <p>16 týmů, švýcarský systém. Tři výhry = postup, tři prohry = konec.</p>
+          </div>
+          <div class="phase">
+            <span class="phase__num">Fáze 2</span>
+            <h3>Elimination Stage</h3>
+            <p>8 postupujících + 8 nasazených týmů bojuje o osm míst v playoff.</p>
+          </div>
+          <div class="phase phase--accent">
+            <span class="phase__num">Fáze 3</span>
+            <h3>Champions Stage</h3>
+            <p>Vyřazovací pavouk Bo3, velké finále Bo5 před plnou O2 arenou.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAMS -->
+  <section class="section section--alt" id="teams">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__tag">02 — Účastníci</span>
+        <h2>Týmy v Champions Stage</h2>
+        <p class="section__desc">Osm týmů, které prošly až do vyřazovací fáze.</p>
+      </div>
+      <div class="teams" id="teamsGrid"><!-- JS --></div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section class="section" id="schedule">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__tag">03 — Rozpis</span>
+        <h2>Program Champions Stage</h2>
+      </div>
+      <div class="schedule" id="scheduleList"><!-- JS --></div>
+    </div>
+  </section>
+
+  <!-- BRACKET -->
+  <section class="section section--alt" id="bracket">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__tag">04 — Pavouk</span>
+        <h2>Playoff bracket</h2>
+        <p class="section__desc">Single elimination · Bo3 · finále Bo5</p>
+      </div>
+      <div class="bracket-scroll">
+        <div class="bracket" id="bracket"><!-- JS --></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STANDINGS -->
+  <section class="section" id="standings">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__tag">05 — Tabulka</span>
+        <h2>Konečné pořadí</h2>
+      </div>
+      <div class="table-wrap">
+        <table class="table" id="standingsTable">
+          <thead>
+            <tr><th>#</th><th>Tým</th><th>Skóre</th><th>Odměna</th></tr>
+          </thead>
+          <tbody><!-- JS --></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__mark">⛌</span>
+        <span class="brand__txt">PRAHA<strong>MAJOR</strong> 2026</span>
+      </div>
+      <p class="footer__note">
+        Neoficiální fanouškovský web. Counter-Strike 2 je ochranná známka společnosti Valve Corporation.
+      </p>
+      <div class="footer__links">
+        <a href="#about">O turnaji</a>
+        <a href="#teams">Týmy</a>
+        <a href="#schedule">Rozpis</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
